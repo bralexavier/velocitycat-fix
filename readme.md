@@ -15,7 +15,7 @@ what needs doing 5 ordered items, each with the root cause and the log line that
                  4  read [perf] after the 64-point budget and fan-out cut
                  5  the 27 unresolved patterns, named, with trace_bullet* flagged
                  
-how to update    steam.inf -> verify_patterns.py -> cs2-sdk candidates -> prove shape
+how to update    steam.inf -> verify_patterns.py -> cs2-sdk.com candidates -> prove shape
                  -> rebuild -> empty logs -> read [diag] -> gate on [perf]
                  
 conventions      SCHEMA never caches a miss, SEH on every engine call, net_client is a
